@@ -1,4 +1,3 @@
-# MyProject Libary
+# Dnd Dice Roller
 
-1. DnD Dice roller
-2. Game Tebak Angka
+Digunakan untuk meng-roll dadu untuk keperluan game roleplay seperti Dungeon And Dragons.
