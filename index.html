@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>D&D Dice Roller</title>
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <h1>D&D Dice Roller</h1>
+            <p class="subtitle">Pilih jumlah, jenis dadu, lalu lempar!</p>
+
+            <div class="control-group">
+                <p class="group-label">Jumlah Dadu</p>
+                <div class="button-row" role="group" aria-label="Jumlah dadu">
+                    <button class="btn_jumlah active" type="button" data-value="1">1</button>
+                    <button class="btn_jumlah" type="button" data-value="2">2</button>
+                    <button class="btn_jumlah" type="button" data-value="3">3</button>
+                    <button class="btn_jumlah" type="button" data-value="4">4</button>
+                    <button class="btn_jumlah" type="button" data-value="5">5</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <p class="group-label">Jenis Dadu</p>
+                <div class="button-row" role="group" aria-label="Jenis dadu">
+                    <button class="btn_jenis" type="button" data-value="4">D4</button>
+                    <button class="btn_jenis active" type="button" data-value="6">D6</button>
+                    <button class="btn_jenis" type="button" data-value="8">D8</button>
+                    <button class="btn_jenis" type="button" data-value="10">D10</button>
+                    <button class="btn_jenis" type="button" data-value="12">D12</button>
+                    <button class="btn_jenis" type="button" data-value="20">D20</button>
+                </div>
+            </div>
+
+            <div class="control-group modifier-group">
+                <label class="group-label" for="inp_modifier">Modifier</label>
+                <input type="number" id="inp_modifier" value="0" min="-20" max="20">
+            </div>
+
+            <button id="roll" type="button">Roll</button>
+
+            <div id="resultArea" class="result-card" aria-live="polite">
+                <p class="result-title">Hasil lemparan dadu akan muncul di sini</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
